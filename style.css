@@ -123,11 +123,10 @@ header {
    width: 0;
    overflow: hidden;
    white-space: nowrap;
-   animation: mengetik 3s linear infinite;
+   animation: mengetik 5s linear infinite;
 }
 
 @keyframes mengetik {
-   @keyframes mengetik {
      0% {
         width: 0;
     }
@@ -140,7 +139,10 @@ header {
         width: 100%;
     }
 
+    
 }
+
+
 
 .hero h1 span {
     color: var(--primary);
